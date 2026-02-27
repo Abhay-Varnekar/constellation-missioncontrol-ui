@@ -91,7 +91,7 @@ constellation-missioncontrol-ui/
 │           ├── LogPanel.svelte
 │           └── Toasts.svelte
 ├── svelte.config.js
-├── vite.config.js
+├── vite.config.mjs
 ├── package.json
 └── README.md
 ```
